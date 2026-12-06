@@ -1,4 +1,5 @@
 import ecommerce from "../assets/ecommerce.png";
+import SBO from "../assets/SBO.png"
 type ProjectItem = {
     Picture: string;
     title: string;
@@ -12,9 +13,16 @@ const projects: ProjectItem[] = [
         title: "e-commerce EZShopping",
         description:
             "I built manman-ecommerce EZShopping to strengthen my full stack skills and learn how online businesses work. It's a React, TypeScript and Tailwind storefront with a Node/Express API and a Postgres database, covering products, categories, cart, and the customer journey. It prepares me to build business websites for real clients.",
-        tech: ["React", "TailwindCSS", "TypeScript","Node.js + Express", "PostgreSQL"],
+        tech: ["React", "TailwindCSS", "TypeScript", "Node.js + Express", "PostgreSQL"],
+    },
+    {
+        Picture: SBO,
+        title: "Student Budget Optimizer Mobile and desktop",
+        description:
+            "Student Budget Optimizer is a desktop app that helps students make their allowance last. Users set a budget, list their expenses ranked by priority (needs, important, nice-to-have), and the optimizer picks the best combination of items that fits the budget, so essentials are covered first. Problem it solves: Students with a fixed allowance often overspend on wants and run out of money before covering needs. This app gives them a clear way to prioritize, see how long their money will last, and avoid running short.",
+        tech: ["React+expo for mobile", "CSS", "SQLITE",  "React + electron for desktop"]
     }
-  
+
 ];
 
 /*
@@ -142,7 +150,7 @@ export function Project() {
                                 className="mb-5 aspect-video w-full rounded-lg object-cover"
                             />
 
-                        
+
 
                             <h2 className="relative m-0 mb-3 pr-10 text-[1.2rem] font-bold leading-[1.3] text-[#f4f6ff]">
                                 {project.title}
