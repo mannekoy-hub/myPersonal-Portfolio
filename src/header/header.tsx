@@ -1,13 +1,12 @@
-
 import { useEffect, useState } from 'react';
 import { FaBars, FaEnvelope, FaFolderOpen, FaHome, FaTimes, FaUser } from 'react-icons/fa';
 import TabIcon from '../assets/tabicon2.png';
 
 const linkClass =
-    'inline-flex items-center gap-2 m-0 rounded-lg px-3 py-2 text-[0.9rem] font-medium tracking-[0.1em] uppercase ' +
+    'inline-flex h-6 items-center gap-1.5 m-0 rounded-md px-2 text-xs font-medium leading-none tracking-[0.08em] uppercase ' +
     'text-[#c9d0f5] no-underline cursor-pointer border-b-2 border-transparent ' +
     'transition-colors duration-200 ease-in hover:bg-[rgba(59,79,216,0.2)] hover:text-[#f4f6ff] hover:border-b-[#3b4fd8] ' +
-    'max-[700px]:py-3';
+    'max-[700px]:h-9 max-[700px]:px-3';
 
 export function Header() {
     const [menuOpen, setMenuOpen] = useState(false);
@@ -49,23 +48,23 @@ export function Header() {
 
     return (
         <header
-            className="fixed top-0 left-0 w-full h-[68px] box-border z-[100] flex items-center px-10
-                 bg-[rgba(5,10,46,0.88)] backdrop-blur-[8px]
-                 border-b border-[rgba(143,156,240,0.28)]
-                 shadow-[0_8px_24px_rgba(2,5,30,0.35)]
-                 max-[700px]:px-4"
+            className="fixed top-4 left-1/2 z-[100] box-border flex h-[28px] w-[calc(100%-2rem)] max-w-6xl -translate-x-1/2 items-center rounded-2xl px-6
+                 bg-[rgba(5,10,46,0.8)] backdrop-blur-[12px]
+                 border border-[rgba(143,156,240,0.28)]
+                 shadow-[0_12px_32px_rgba(2,5,30,0.45)]
+                 max-[700px]:top-2 max-[700px]:w-[calc(100%-1rem)] max-[700px]:px-4"
         >
-            <h1 className="m-0 flex items-center gap-2 text-[1.4rem] font-bold tracking-[0.04em] text-[#f4f6ff] whitespace-nowrap max-[400px]:text-[1.1rem]">
-                <img className="h-8 w-8 rounded-md object-cover" src={TabIcon} alt="" />
+            <h1 className="m-0 flex h-full items-center gap-1.5 text-base leading-none font-bold tracking-[0.04em] text-[#f4f6ff] whitespace-nowrap max-[400px]:text-[0.95rem]">
+                <img className="h-5 w-5 shrink-0 rounded object-cover" src={TabIcon} alt="" />
                 Manman<span className="text-[#8f9cf0]">.dev</span>
             </h1>
 
             <nav
                 id="primary-navigation"
                 aria-label="Primary navigation"
-                className={`ml-auto flex items-center justify-end gap-9 ${
+                className={`ml-auto flex h-full items-center justify-end gap-3 ${
                     menuOpen
-                        ? 'max-[700px]:absolute max-[700px]:left-0 max-[700px]:right-0 max-[700px]:top-[68px] max-[700px]:flex max-[700px]:flex-col max-[700px]:items-stretch max-[700px]:gap-0 max-[700px]:border-b max-[700px]:border-[rgba(143,156,240,0.28)] max-[700px]:bg-[rgba(5,10,46,0.97)] max-[700px]:px-5 max-[700px]:py-2 max-[700px]:shadow-[0_8px_24px_rgba(2,5,30,0.35)]'
+                        ? 'max-[700px]:absolute max-[700px]:left-0 max-[700px]:right-0 max-[700px]:top-[calc(100%+8px)] max-[700px]:h-auto max-[700px]:flex max-[700px]:flex-col max-[700px]:items-stretch max-[700px]:gap-0 max-[700px]:rounded-2xl max-[700px]:border max-[700px]:border-[rgba(143,156,240,0.28)] max-[700px]:bg-[rgba(5,10,46,0.97)] max-[700px]:px-5 max-[700px]:py-2 max-[700px]:shadow-[0_12px_32px_rgba(2,5,30,0.45)]'
                         : 'max-[700px]:hidden'
                 }`}
             >
@@ -97,7 +96,7 @@ export function Header() {
 
             <button
                 type="button"
-                className="ml-auto hidden h-11 w-11 items-center justify-center rounded-lg text-[#f4f6ff] transition hover:bg-[rgba(143,156,240,0.16)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8f9cf0] max-[700px]:inline-flex"
+                className="ml-auto hidden h-6 w-6 items-center justify-center rounded-md text-xs text-[#f4f6ff] transition hover:bg-[rgba(143,156,240,0.16)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8f9cf0] max-[700px]:inline-flex"
                 aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
                 aria-expanded={menuOpen}
                 aria-controls="primary-navigation"

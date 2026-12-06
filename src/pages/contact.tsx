@@ -1,6 +1,5 @@
 import type { FormEvent } from "react";
 import { FaEnvelope, FaFacebookF, FaMapMarkerAlt, FaPhone } from "react-icons/fa";
-import { Header } from "../header/header";
 
 const EMAIL = "sorrosamanuel9@gmail.com";
 
@@ -40,7 +39,6 @@ export function Contact() {
                  after:w-[380px] after:h-[380px] after:-right-[90px] after:-bottom-[130px]
                  after:border after:border-[rgba(143,156,240,0.18)]"
     >
-      <Header />
 
       <main
         className="relative z-[1] mx-auto box-border grid min-h-screen w-full max-w-[1100px] grid-cols-1
@@ -49,7 +47,7 @@ export function Contact() {
         {/* ---------- Intro and contact details ---------- */}
         <section className="motion-reveal motion-reveal-left border-l-[3px] border-[#3b4fd8] pl-8 max-[700px]:border-l-0 max-[700px]:border-t-[3px] max-[700px]:pl-0 max-[700px]:pt-6">
           <h1 className="m-0 text-[clamp(2.2rem,5vw,3.6rem)] font-extrabold leading-[1.1] tracking-[0.02em] text-[#f4f6ff]">
-            Let's talk
+            Let’s make your next big idea happen.
           </h1>
           <span
             className="mt-5 block h-[3px] w-[90px] rounded-[2px] bg-[image:linear-gradient(90deg,#f4f6ff,#3b4fd8)]"

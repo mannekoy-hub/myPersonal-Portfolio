@@ -1,4 +1,3 @@
-import { Header } from "../header/header";
 import myPic3 from '../assets/myPic4.png';
 import './glitchhomePic.css'
 
@@ -22,8 +21,6 @@ export function Home() {
                  after:w-[380px] after:h-[380px] after:-right-[90px] after:-bottom-[130px]
                  after:border after:border-[rgba(143,156,240,0.18)]"
         >
-            <Header />
-
             <div
                 className="relative z-[1] min-h-screen box-border flex items-center justify-center flex-wrap
                    gap-[60px] pt-[100px] px-10 pb-10

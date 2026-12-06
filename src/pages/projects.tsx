@@ -1,6 +1,6 @@
-import { Header } from "../header/header";
-
+import ecommerce from "../assets/ecommerce.png";
 type ProjectItem = {
+    Picture: string;
     title: string;
     description: string;
     tech: string[];
@@ -8,41 +8,13 @@ type ProjectItem = {
 
 const projects: ProjectItem[] = [
     {
-        title: "Task Organizer",
+        Picture: ecommerce,
+        title: "e-commerce EZShopping",
         description:
-            "The Task Organizer is a simple web app built with HTML, CSS, and JavaScript that lets users add, manage, and track tasks interactively with options to mark them complete or delete them.",
-        tech: ["HTML", "CSS", "JavaScript"],
-    },
-    {
-        title: "Calculator",
-        description:
-            "The Calculator is a web application built with HTML, CSS, and JavaScript that allows users to perform basic arithmetic operations through an interactive interface.",
-        tech: ["HTML", "CSS", "JavaScript"],
-    },
-    {
-        title: "Book Management System",
-        description:
-            "The Book Management System is a Java-based application that enables users to add, update, search, and organize books efficiently, providing a structured way to manage a personal or library collection.",
-        tech: ["Java"],
-    },
-    {
-        title: "Banking System",
-        description:
-            "The Banking System is a Java application that simulates core banking operations such as deposits, withdrawals, balance checks, and account management, providing a structured way to handle financial transactions.",
-        tech: ["Java"],
-    },
-    {
-        title: "Simple Calculator",
-        description:
-            "The Simple Calculator is a Java program that performs basic arithmetic operations like addition, subtraction, multiplication, and division through a straightforward console or GUI interface.",
-        tech: ["Java"],
-    },
-    {
-        title: "Weather Tracker Website",
-        description:
-            "The Weather Tracker Website is a responsive web app built with HTML, CSS, and JavaScript that integrates weather APIs to display real-time forecasts and conditions for any location.",
-        tech: ["HTML", "CSS", "JavaScript"],
-    },
+            "I built manman-ecommerce EZShopping to strengthen my full stack skills and learn how online businesses work. It's a React, TypeScript and Tailwind storefront with a Node/Express API and a Postgres database, covering products, categories, cart, and the customer journey. It prepares me to build business websites for real clients.",
+        tech: ["React", "TailwindCSS", "TypeScript","Node.js + Express", "PostgreSQL"],
+    }
+  
 ];
 
 /*
@@ -146,7 +118,6 @@ export function Project() {
                  after:border after:border-[rgba(143, 156, 240, 0.93)]"
         >
             <style>{cardStyles}</style>
-            <Header />
 
             <main className="relative z-[1] mx-auto box-border w-full max-w-[1100px] px-6 pt-[108px] pb-20 sm:px-10">
                 <div className="motion-reveal mb-10 border-l-[3px] border-[#3b4fd8] pl-6">
@@ -165,13 +136,13 @@ export function Project() {
                             key={project.title}
                             className="motion-reveal motion-card angle-card angle-card-hover group relative flex flex-col overflow-hidden p-7"
                         >
-                         
-                            <span
-                                className="pointer-events-none absolute -right-12 -top-12 h-28 w-28 rounded-full border-[7px]
-                           border-[rgba(161, 172, 234, 0.72)] transition-colors duration-200 ease-in
-                           group-hover:border-[#3b4fd8]"
-                                aria-hidden="true"
-                            ></span>
+                            <img
+                                src={project.Picture}
+                                alt=""
+                                className="mb-5 aspect-video w-full rounded-lg object-cover"
+                            />
+
+                        
 
                             <h2 className="relative m-0 mb-3 pr-10 text-[1.2rem] font-bold leading-[1.3] text-[#f4f6ff]">
                                 {project.title}

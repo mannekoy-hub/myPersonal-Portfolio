@@ -1,7 +1,6 @@
 import { useState, type ReactNode } from "react";
 import { FaGithub, FaGraduationCap, FaUniversity } from "react-icons/fa";
 import { SiGithubcopilot } from "react-icons/si";
-import { Header } from "../header/header";
 import myPic from "../assets/myPic6.jpg";
 
 /* ---------- Data ---------- */
@@ -111,6 +110,46 @@ const stackGroups: StackGroup[] = [
         name: "REST APIs",
         description: "Resource-based web services",
         badge: "API",
+      },
+    ],
+  },
+  {
+    title: "Desktop Development:",
+    items: [
+      {
+        name: "React + Electron",
+        description: "Cross-platform desktop apps",
+        icon: "https://cdn.simpleicons.org/electron",
+      },
+      {
+        name: "SQLite",
+        description: "Lightweight local database",
+        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg",
+      },
+      {
+        name: "PostgreSQL",
+        description: "Relational database",
+        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg",
+      },
+    ],
+  },
+  {
+    title: "Mobile Development:",
+    items: [
+      {
+        name: "React Native + Expo",
+        description: "Cross-platform mobile apps",
+        icon: "https://cdn.simpleicons.org/expo",
+      },
+      {
+        name: "SQLite",
+        description: "On-device local database",
+        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg",
+      },
+      {
+        name: "PostgreSQL",
+        description: "Relational database",
+        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg",
       },
     ],
   },
@@ -376,7 +415,6 @@ export function About() {
                  after:border after:border-[rgba(143,156,240,0.18)]"
     >
       <style>{ringStyles}</style>
-      <Header />
 
       <main className="relative z-[1] mx-auto box-border w-full max-w-[1100px] px-6 pt-[108px] pb-20 sm:px-10">
         {/* ---------- Hero ---------- */}
@@ -499,7 +537,7 @@ export function About() {
           <div className="flex flex-col gap-10">
             {stackGroups.map((group) => (
               <div key={group.title}>
-                <h3 className="m-0 mb-4 text-[1.05rem] font-bold text-[white]]">{group.title}</h3>
+                <h3 className="m-0 mb-4 text-[1.05rem] font-bold text-[#f4f6ff]">{group.title}</h3>
                 <div className="motion-stagger grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
                   {group.items.map((item) => (
                     <div
