@@ -8,10 +8,10 @@ import myPic from "../assets/myPic6.jpg";
 const sentences: string[] = [
   "I'm a Computer Engineering student.",
   "I have a strong interest in software engineering.",
-  "Started out learning the basics of web development.",
+  "Started out learning the basics of Software development.",
   "Now exploring systems and tools that scale.",
   "Driven by the goal of becoming a software engineer.",
-  "Focused on building websites and applications.",
+  "Focused on building website, desktop and mobile applications.",
   "Passionate about solving real-world problems.",
 ];
 
@@ -185,6 +185,16 @@ const stackGroups: StackGroup[] = [
         name: "Railway",
         description: "Backend and database hosting",
         icon: "https://cdn.simpleicons.org/railway",
+      },
+      {
+        name: "Render",
+        description: "Web service and backend hosting",
+        icon: "https://cdn.simpleicons.org/render",
+      },
+      {
+        name: "Neon",
+        description: "Serverless PostgreSQL database",
+        icon: "https://cdn.simpleicons.org/neon",
       },
       {
         name: "VS Code",
