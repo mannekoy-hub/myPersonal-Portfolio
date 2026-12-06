@@ -12,7 +12,7 @@ const projects: ProjectItem[] = [
         Picture: ecommerce,
         title: "e-commerce EZShopping",
         description:
-            "I built manman-ecommerce EZShopping to strengthen my full stack skills and learn how online businesses work. It's a React, TypeScript and Tailwind storefront with a Node/Express API and a Postgres database, covering products, categories, cart, and the customer journey. It prepares me to build business websites for real clients.",
+            "I built e-commerce EZShopping to strengthen my full stack skills and learn how online businesses work. It's a React, TypeScript and Tailwind storefront with a Node/Express API and a Postgres database, covering products, categories, cart, and the customer journey. It prepares me to build business websites for real clients.",
         tech: ["React", "TailwindCSS", "TypeScript", "Node.js + Express", "PostgreSQL"],
     },
     {
