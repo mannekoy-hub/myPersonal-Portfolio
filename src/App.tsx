@@ -3,6 +3,7 @@ import { Home } from './pages/home';
 import { About } from './pages/about.';
 import { Project } from './pages/projects';
 import { Contact } from './pages/contact';
+import Stack from './pages/stack';
 import { Header } from './header/header';
 import './App.css'
 
@@ -59,6 +60,7 @@ function App() {
      <Header></Header>
      <section id='home'><Home/></section>
      <section id='about'><About/></section>
+     <section id='stack'><Stack/></section>
      <section id='projects'><Project/></section>
      <section id='contact'><Contact/></section>
      </>

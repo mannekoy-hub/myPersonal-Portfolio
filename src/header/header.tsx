@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react';
-import { FaBars, FaEnvelope, FaFolderOpen, FaHome, FaTimes, FaUser } from 'react-icons/fa';
-import TabIcon from '../assets/tabicon2.png';
+import { FaBars, FaEnvelope, FaFolderOpen, FaHome, FaTimes, FaTools, FaUser } from 'react-icons/fa';
+//import TabIcon from '../assets/tabicon2.png';
+//import RevampedLogo from '../assets/RevampedLogo.png';
+import Logo3 from '../assets/Logo3.png';
 
 const linkClass =
     'inline-flex h-6 items-center gap-1.5 m-0 rounded-md px-2 text-xs font-medium leading-none tracking-[0.08em] uppercase ' +
@@ -15,7 +17,7 @@ export function Header() {
     useEffect(() => {
         const updateActiveSection = () => {
             const activationPoint = window.innerHeight * 0.35;
-            const sections = ['home', 'about', 'projects', 'contact']
+            const sections = ['home', 'about', 'stack', 'projects', 'contact']
                 .map((id) => document.getElementById(id))
                 .filter((section): section is HTMLElement => section !== null);
 
@@ -48,14 +50,14 @@ export function Header() {
 
     return (
         <header
-            className="fixed top-4 left-1/2 z-[100] box-border flex h-[28px] w-[calc(100%-2rem)] max-w-6xl -translate-x-1/2 items-center rounded-2xl px-6
+            className="fixed top-4 left-1/2 z-[100] box-border flex h-[38px] w-[calc(60%-1rem)] max-w-6xl -translate-x-1/2 items-center rounded-2xl px-6
                  bg-[rgba(5,10,46,0.8)] backdrop-blur-[12px]
                  border border-[rgba(143,156,240,0.28)]
                  shadow-[0_12px_32px_rgba(2,5,30,0.45)]
                  max-[700px]:top-2 max-[700px]:w-[calc(100%-1rem)] max-[700px]:px-4"
         >
             <h1 className="m-0 flex h-full items-center gap-1.5 text-base leading-none font-bold tracking-[0.04em] text-[#f4f6ff] whitespace-nowrap max-[400px]:text-[0.95rem]">
-                <img className="h-5 w-5 shrink-0 rounded object-cover" src={TabIcon} alt="" />
+                <img className="h-5 w-5 shrink-0 rounded object-cover" src={Logo3} alt="" />
                 Manman<span className="text-[#8f9cf0]">.dev</span>
             </h1>
 
@@ -78,6 +80,12 @@ export function Header() {
                     <a href="#about" className={getLinkClass('about')} onClick={() => setMenuOpen(false)}>
                         <FaUser aria-hidden="true" />
                         about
+                    </a>
+                </p>
+                <p className="m-0">
+                    <a href="#stack" className={getLinkClass('stack')} onClick={() => setMenuOpen(false)}>
+                        <FaTools aria-hidden="true" />
+                        stack
                     </a>
                 </p>
                 <p className="m-0">

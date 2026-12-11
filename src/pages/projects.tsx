@@ -19,8 +19,8 @@ const projects: ProjectItem[] = [
         Picture: SBO,
         title: "Student Budget Optimizer Mobile and desktop",
         description:
-            "Student Budget Optimizer is a desktop app that helps students make their allowance last. Users set a budget, list their expenses ranked by priority (needs, important, nice-to-have), and the optimizer picks the best combination of items that fits the budget, so essentials are covered first. Problem it solves: Students with a fixed allowance often overspend on wants and run out of money before covering needs. This app gives them a clear way to prioritize, see how long their money will last, and avoid running short.",
-        tech: ["React+expo for mobile", "CSS", "SQLITE",  "React + electron for desktop"]
+            "Student Budget Optimizer is a Desktop and Mobile app that helps students make their allowance last. Users set a budget, list their expenses ranked by priority (needs, important, nice-to-have), and the optimizer picks the best combination of items that fits the budget, so essentials are covered first. Problem it solves: Students with a fixed allowance often overspend on wants and run out of money before covering needs. This app gives them a clear way to prioritize, see how long their money will last, and avoid running short.",
+        tech: ["React+expo for mobile", "SQLITE",  "React + electron for desktop"]
     }
 
 ];

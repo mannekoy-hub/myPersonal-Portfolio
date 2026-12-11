@@ -1,5 +1,14 @@
 import type { FormEvent } from "react";
-import { FaEnvelope, FaFacebookF, FaMapMarkerAlt, FaPhone } from "react-icons/fa";
+import {
+  FaArrowLeft,
+  FaArrowRight,
+  FaEllipsisV,
+  FaEnvelope,
+  FaFacebookF,
+  FaMapMarkerAlt,
+  FaPhone,
+  FaSearch,
+} from "react-icons/fa";
 
 const EMAIL = "sorrosamanuel9@gmail.com";
 
@@ -12,6 +21,9 @@ const inputClass =
 const iconWrapClass =
   "flex h-10 w-10 shrink-0 items-center justify-center rounded-full " +
   "border border-[rgba(143,156,240,0.28)] bg-[rgba(17,32,154,0.35)] text-[#8f9cf0]";
+
+const navBtnClass =
+  "flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[rgba(244,246,255,0.12)] text-[0.6rem] text-[#c9d0f5]";
 
 export function Contact() {
   // There is no backend, so the form opens the visitor's email app
@@ -55,8 +67,7 @@ export function Contact() {
           ></span>
 
           <p className="m-0 mt-6 max-w-[520px] text-[1.1rem] leading-[1.7] text-[#c9d0f5]">
-            Open to fullstack roles, website developing, or just talking about distributed
-            databases over coffee.
+            Open to fullstack roles, Automation, webApp, mobile-App and desktop-App development.
           </p>
 
           <ul className="motion-stagger m-0 mt-8 flex list-none flex-col gap-4 p-0">
@@ -97,50 +108,75 @@ export function Contact() {
           </ul>
         </section>
 
-        {/* ---------- Message form ---------- */}
+        {/* ---------- Message form (browser window look) ---------- */}
         <form
           onSubmit={handleSubmit}
-          className="motion-reveal motion-reveal-right motion-card relative flex flex-col gap-4 overflow-hidden rounded-2xl border border-[rgba(143,156,240,0.28)]
-                     bg-[rgba(5,10,46,0.6)] p-6 shadow-[0_20px_40px_rgba(2,5,30,0.35)] backdrop-blur-[6px] sm:p-8"
+          className="motion-reveal motion-reveal-right motion-card relative flex flex-col overflow-hidden rounded-2xl
+                     border border-[rgba(143,156,240,0.28)] bg-[rgba(5,10,46,0.6)]
+                     shadow-[0_20px_40px_rgba(2,5,30,0.35)] backdrop-blur-[6px]"
         >
-          <span
-            className="pointer-events-none absolute -right-14 -top-14 h-32 w-32 rounded-full border-[8px] border-[rgba(143,156,240,0.28)]"
+          {/* Window title bar */}
+          <div
+            className="flex items-center gap-3 border-b border-[rgba(143,156,240,0.28)] bg-[rgba(143,156,240,0.16)] px-4 py-3"
             aria-hidden="true"
-          ></span>
-
-          <input
-            type="text"
-            name="name"
-            className={inputClass}
-            placeholder="your name"
-            aria-label="Your name"
-            autoComplete="name"
-            required
-          />
-          <input
-            type="email"
-            name="email"
-            className={inputClass}
-            placeholder="you@company.com"
-            aria-label="Your email"
-            autoComplete="email"
-            required
-          />
-          <textarea
-            name="message"
-            className={`${inputClass} min-h-[160px] resize-y`}
-            placeholder="your message"
-            aria-label="Your message"
-            required
-          ></textarea>
-          <button
-            type="submit"
-            className="cursor-pointer rounded-lg border border-[#8f9cf0] bg-[#3b4fd8] px-6 py-3 text-[1rem] font-semibold
-                       tracking-[0.02em] text-[#f4f6ff] transition-colors duration-200 ease-in
-                       hover:bg-[#11209a] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#f4f6ff]"
           >
-            send message
-          </button>
+            <div className="flex shrink-0 items-center gap-2">
+              <span className="h-3 w-3 rounded-full bg-[#f4f6ff]"></span>
+              <span className="h-3 w-3 rounded-full bg-[#8f9cf0]"></span>
+              <span className="h-3 w-3 rounded-full bg-[#3b4fd8]"></span>
+            </div>
+
+            <span className={navBtnClass}>
+              <FaArrowLeft />
+            </span>
+            <span className={navBtnClass}>
+              <FaArrowRight />
+            </span>
+
+            <div className="flex h-6 min-w-0 flex-1 items-center justify-between gap-2 rounded-full bg-[rgba(5,10,46,0.7)] px-3 text-[0.72rem] text-[#c9d0f5]">
+              <span className="truncate">{EMAIL}</span>
+              <FaSearch className="shrink-0 text-[0.65rem] text-[#8f9cf0]" />
+            </div>
+
+            <FaEllipsisV className="shrink-0 text-[0.75rem] text-[#8f9cf0]" />
+          </div>
+
+          {/* Window content */}
+          <div className="flex flex-col gap-4 p-6 sm:p-8">
+            <input
+              type="text"
+              name="name"
+              className={inputClass}
+              placeholder="your name"
+              aria-label="Your name"
+              autoComplete="name"
+              required
+            />
+            <input
+              type="email"
+              name="email"
+              className={inputClass}
+              placeholder="you@company.com"
+              aria-label="Your email"
+              autoComplete="email"
+              required
+            />
+            <textarea
+              name="message"
+              className={`${inputClass} min-h-[160px] resize-y`}
+              placeholder="your message"
+              aria-label="Your message"
+              required
+            ></textarea>
+            <button
+              type="submit"
+              className="cursor-pointer rounded-lg border border-[#8f9cf0] bg-[#3b4fd8] px-6 py-3 text-[1rem] font-semibold
+                         tracking-[0.02em] text-[#f4f6ff] transition-colors duration-200 ease-in
+                         hover:bg-[#11209a] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#f4f6ff]"
+            >
+              send message
+            </button>
+          </div>
         </form>
       </main>
     </div>
