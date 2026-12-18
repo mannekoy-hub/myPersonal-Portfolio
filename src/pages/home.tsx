@@ -64,12 +64,11 @@ export function Home() {
                     ></span>
 
                     <h3 className={`${h3Class} !font-semibold !text-[#f4f6ff]`}>
-                        I'm a Computer Engineering focused on distributed systems, and developer tooling.
+                        Need software or automation for your business? I build websites, online stores, and web, mobile, and desktop apps.
                     </h3>
-                    <h3 className={h3Class}>- Currently a Computer Engineering student who build websites/apps that provide practical solutions.</h3>
-                     <h3 className={h3Class}>- I design and build scalable e-commerce sites and practical web applications.</h3>
-                       <h3 className={h3Class}>- Need software or automation for your business? I build websites, online stores, and apps for web, mobile, and desktop.</h3>
-                         <h3 className={h3Class}>- I turn your business needs into working software and automated workflows across web, mobile, desktop.</h3>
+                    <h3 className={h3Class}>- I design and build reliable e-commerce sites and practical web applications.</h3>
+                    <h3 className={h3Class}>- I turn your business needs into working software and automated workflows across web, mobile, and desktop.</h3>
+                    <h3 className={h3Class}>- I'm a Computer Engineering student who builds practical, user-friendly apps, with a focus on distributed systems and developer tooling.</h3>
                 </div>
             </div>
         </div>

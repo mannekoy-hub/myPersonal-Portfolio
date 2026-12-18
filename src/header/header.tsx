@@ -4,6 +4,7 @@ import { FaBars, FaEnvelope, FaFolderOpen, FaHome, FaTimes, FaTools, FaUser } fr
 //import RevampedLogo from '../assets/RevampedLogo.png';
 import Logo3 from '../assets/Logo3.png';
 
+
 const linkClass =
     'inline-flex h-6 items-center gap-1.5 m-0 rounded-md px-2 text-xs font-medium leading-none tracking-[0.08em] uppercase ' +
     'text-[#c9d0f5] no-underline cursor-pointer border-b-2 border-transparent ' +
@@ -50,7 +51,7 @@ export function Header() {
 
     return (
         <header
-            className="fixed top-4 left-1/2 z-[100] box-border flex h-[38px] w-[calc(60%-1rem)] max-w-6xl -translate-x-1/2 items-center rounded-2xl px-6
+            className="fixed top-4 left-1/2 z-[100] box-border flex h-[38px] w-[min(calc(100%_-_1rem),max(calc(60%_-_1rem),46rem))] max-w-6xl -translate-x-1/2 items-center rounded-2xl px-6
                  bg-[rgba(5,10,46,0.8)] backdrop-blur-[12px]
                  border border-[rgba(143,156,240,0.28)]
                  shadow-[0_12px_32px_rgba(2,5,30,0.45)]
