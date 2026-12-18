@@ -829,6 +829,7 @@ export default function Stack() {
                     {agent.name}
                   </li>
                 ))}
+                
               </ul>
             </section>
           </RingCarousel>
